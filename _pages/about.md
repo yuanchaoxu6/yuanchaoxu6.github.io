@@ -8,14 +8,16 @@ redirect_from:
 - /about.html
 ---
 
-I am an Assistant Professor in the [<font color="#0081ff">Department of Computer Science and Engineering</font>](https://engineering.ucsc.edu/departments/computer-science-and-engineering/) at the [<font color="#0081ff">University of California, Santa Cruz</font>](https://www.ucsc.edu/). I am a recipient of the **NSF CAREER Award**. Prior to joining UCSC, I received my Ph.D. in Computer Science from North Carolina State University (NCSU), advised by [<font color="#0081ff">Prof. Xipeng Shen</font>](https://pictureresearch.github.io/picture_website/xshen5/index.htm) and [<font color="#0081ff">Prof. Yan Solihin</font>](https://sites.google.com/view/arpers). I received my M.S. in Computer Science from Tsinghua University, advised by [<font color="#0081ff">Prof. Wei Xue</font>](https://www.cs.tsinghua.edu.cn/csen/info/1154/3947.htm), and my B.S. in Software Engineering from Jilin University. From the summer of 2021 to December 2022, I worked as a research intern at [<font color="#0081ff">SystemResearch@Google</font>](https://techsysinfra.google/research/), where I was advised by [<font color="#0081ff">Prof. David E. Culler</font>](http://people.eecs.berkeley.edu/~culler/).
+I am an Assistant Professor in the [Department of Computer Science and Engineering](https://engineering.ucsc.edu/departments/computer-science-and-engineering/) at the [University of California, Santa Cruz](https://www.ucsc.edu/). I am a recipient of the **NSF CAREER Award**.
 
 My research focuses on **computer architectures and systems for efficient and secure AI and data center infrastructure**. My group works on two main directions:
 
 - **GPU memory architectures and ML system co-design:** improving memory management, data movement, and resource sharing for efficient AI workloads.
 - **CXL memory architectures and systems:** enabling scalable and secure memory disaggregation through architectural and system support for caching, data management, and confidential computing.
 
-**I am always looking for self-motivated Ph.D. students interested in these areas. Feel free to contact me at yxu314@ucsc.edu if you are interested in working with me!**
+I received my Ph.D. in Computer Science from North Carolina State University (NCSU), advised by [Prof. Xipeng Shen](https://pictureresearch.github.io/picture_website/xshen5/index.htm) and [Prof. Yan Solihin](https://sites.google.com/view/arpers). I received my M.S. in Computer Science from Tsinghua University, advised by [Prof. Wei Xue](https://www.cs.tsinghua.edu.cn/csen/info/1154/3947.htm), and my B.S. in Software Engineering from Jilin University. From summer 2021 to December 2022, I was a research intern at [SystemResearch@Google](https://techsysinfra.google/research/), mentored by [Prof. David E. Culler](http://people.eecs.berkeley.edu/~culler/).
+
+**I am looking for motivated Ph.D. students interested in computer architecture and systems.** Feel free to contact me at [yxu314@ucsc.edu](mailto:yxu314@ucsc.edu)!
 
 <!-- [<font color="#0081ff">CV</font>](http://yuanchaoxu6.github.io/files/CV_Yuanchao_Xu.pdf) -->
 
