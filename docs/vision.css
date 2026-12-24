@@ -1,3 +1,15 @@
+/* Keep the homepage name prominent without crowding the academic title. */
+@media screen {
+ .intro .name .profile-name{font-size:clamp(1.75rem,1.4rem + 2vw,3rem);letter-spacing:-.035em}
+}
+@media screen and (min-width:901px) {
+ .intro .profile-name + .role{margin-top:.625rem}
+}
+.intro .contact .profile-cv{white-space:nowrap}
+@media(max-width:480px){
+ .intro .contact:has(.profile-cv) .emailfull{display:none}
+ .intro .contact:has(.profile-cv) .emailshort{display:inline}
+}
 .mix-e .intro .affiliation{line-height:1.45}
 .mix-e .intro .bio{
  grid-column:1/-1;max-width:100%;margin:1rem 0 0;
