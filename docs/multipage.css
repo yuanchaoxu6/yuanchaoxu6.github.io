@@ -1,0 +1,168 @@
+/* Match rows across the two lists without adding subheadings. */
+.multi .mix-topics .focus-area h3{margin-bottom:.83rem}
+.multi .mix-topics .focus-area .works li{border-top:1px solid var(--line)}
+.multi .mix-topics .focus-area .works a{padding:.58rem 0}
+.multi .mix-topics .focus-area .works b{padding-right:.22rem}
+.multi .mix-topics .focus-area .works .brief{font-size:.965rem}
+.multi .focus-area .works small{margin-left:0}
+.multi .mix-news li div:last-child{text-wrap:pretty}
+.multi .mix-news b{white-space:nowrap}
+.multi .vision-x1{inline-size:100%;margin-bottom:1.4rem}
+.multi .recent-work-heading{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:.32rem 1.2rem;margin:0 0 .77rem;font-size:1.1rem;font-weight:700;color:var(--navy);line-height:1.4}
+@media(max-width:680px){
+ .multi .vision-x1{margin-bottom:1.06rem}
+ .multi .recent-work-heading{font-size:1rem;gap:.3rem .7rem}
+ .multi .recent-work-heading .textlink{font-size:.93rem}
+}
+.multi .mix-research{margin-bottom:2.32rem}
+.page-group .alumni-leads{padding-bottom:1.35rem;border-bottom:1px solid var(--rule);margin-bottom:1rem}
+.page-group .team .alumni-leads h3{font:700 1.08rem/1.4 var(--sans);letter-spacing:normal}
+.page-group .team .alumni-leads .small{color:var(--muted);font-size:.98rem}
+.page-group .team .person{min-width:0;grid-template-columns:clamp(5rem,8vw,7rem) minmax(0,1fr);gap:1.14rem}
+.page-group .team .person .by-student>div{column-gap:.8rem}
+.page-group .team .by-student a{font-size:.94rem}
+@supports(grid-template-rows:subgrid){
+ @media(min-width:781px){
+  .multi .focus-area{grid-row:span 7}
+  .multi .focus-area .works{grid-row:span 6}
+  .multi .focus-area .works li{display:grid;align-items:center}
+ }
+}
+@media (max-width:1100px){
+ .page-group .team .people{gap:0 1.5rem}
+}
+@media(max-width:680px){
+ .multi .mix-topics .focus-area h3{margin-bottom:.68rem}
+ .multi .mix-topics .focus-area .works a{padding:.51rem 0}
+ .multi .mix-topics .focus-area .works small{margin-left:0}
+ .multi .mix-news li{line-height:1.48}
+ .multi .mix-topics .focus-area h3 svg{display:block;width:1.6rem;height:1.6rem}
+ .page-group .team .person{gap:.82rem;grid-template-columns:clamp(4.3rem,21vw,6.5rem) minmax(0,1fr)}
+}
+@media(max-width:390px){
+ .page-group .team .by-student a{white-space:normal}
+}
+.multi .mix-news .news-links{font-size:.96rem;line-height:1.5;margin-top:.21rem}
+.multi .news-links a{white-space:nowrap;font-weight:700}
+.multi .news-links span{color:var(--muted);padding-inline:.21rem}
+.multi .news-stacked .news-links{display:flex;flex-direction:column;align-items:flex-start;gap:.18rem}
+.multi .news-stacked .news-links span{display:none}
+
+/* The five primary pages use the same masthead and type scale. */
+.multi .role a{color:inherit}
+.multi .intro .bio a{display:inline;white-space:nowrap}
+.multi .role a:hover{color:var(--link)}
+.multi .mix-news details li{grid-template-columns:7.5rem minmax(0,1fr)}
+.page-links{display:flex;gap:.42rem 1.4rem;flex-wrap:wrap;align-items:baseline}
+.page-links a,.terms span{white-space:nowrap}
+.directory-section>h2,.page-group .groupbody>h2,.page-group .split h2{
+ font-size:1.65rem;line-height:1.28;letter-spacing:-.028em}
+.directory-section>h2{padding-bottom:.87rem;border-bottom:1px solid #a9bbcb}
+.directory-section+.directory-section{margin-top:2.05rem}
+.course-entry,.service-list>div{
+ display:grid;grid-template-columns:9.5rem minmax(0,1fr);column-gap:1.18rem;border-bottom:1px solid var(--rule)}
+.course-entry{padding:1.45rem 0}
+.course-entry:last-child,.service-list>div:last-child{border-bottom:0;padding-bottom:0}
+.course-code,.service-list dt{color:#925030;font-size:.96rem;font-weight:700;line-height:1.48}
+.course-code{padding-top:.14rem}
+.course-code .catalog-link{display:block;margin-top:.27rem;width:fit-content;font-size:.93rem}
+.course-entry h3{font-size:1.31rem;font-weight:400;letter-spacing:-.018em;text-wrap:pretty;line-height:1.42}
+.course-entry p{max-width:82ch;font-size:1.02rem;line-height:1.54;color:#40576c;margin-top:.34rem;text-wrap:pretty}
+.course-entry .catalog-name{color:var(--muted);font-size:.95rem}
+.course-entry .terms{margin-top:.5rem;font-size:.96rem;color:var(--muted);font-variant-numeric:tabular-nums;word-spacing:.05rem}
+.service-list>div{grid-template-columns:9.5rem minmax(0,1fr) auto;padding:.72rem 0;align-items:baseline}
+.service-list dd{font-size:1.01rem;text-wrap:pretty}
+.service-list .years{font-size:.96rem;color:var(--muted);text-align:right;font-variant-numeric:tabular-nums}
+.page-group .groupbody{padding-top:0}
+.page-group .person h3 a{color:var(--link)}
+.page-group .people{margin-top:.85rem}
+.page-group .person{border-color:var(--rule)}
+.page-group .people .person:nth-child(-n+2){border-color:#a9bbcb}
+.page-group .team .person h3,.page-group .team .coadvised h3{font:400 1.28rem/1.42 var(--serif);letter-spacing:-.018em}
+.page-group .person .small{font-size:.96rem}
+.page-group .team .by-student>span{font-size:.92rem}
+.page-group .team .by-student a span{color:var(--muted)}
+.page-group .split{grid-template-columns:24% minmax(0,1fr)}
+.page-group .split p{font-size:1.02rem}
+.page-group .coadvised p{margin-top:.27rem}
+.page-group .pairs>div{padding:.72rem 0;font-size:1rem}
+.page-group .pairs dd{color:var(--muted)}
+.page-group .groupbody>section:last-child{padding-bottom:0}
+@media(min-width:901px) and (max-width:1190px){
+ .page-index.multi .dept{display:block}
+}
+@media(max-width:900px){
+ .page-group .split{grid-template-columns:1fr}
+ .course-entry,.service-list>div{grid-template-columns:8.25rem minmax(0,1fr);column-gap:.95rem}
+ .service-list>div{grid-template-columns:8.25rem minmax(0,1fr) auto}
+ .service-list .years{max-width:10rem}
+ .page-links{gap:.42rem 1rem}
+}
+@media(max-width:780px){
+ .multi .mix-news details li{grid-template-columns:1fr}
+ .page-group .people{grid-template-columns:1fr}
+ .page-group .people .person:nth-child(2){border-color:var(--rule)}
+}
+@media(max-width:680px){
+ .page-links{gap:.5rem 1.07rem}
+ .page-links .textlink{font-size:.94rem}
+ .directory-section>h2,.page-group .groupbody>h2,.page-group .split h2{font-size:1.39rem}
+ .page-group .team .person h3,.page-group .team .coadvised h3{font-size:1.17rem}
+ .page-group .team .person .small{font-size:.91rem}
+ .page-group .team .person{padding:1.18rem 0}
+ .page-group .team .people{margin-bottom:.65rem}
+ .course-entry{grid-template-columns:minmax(0,1fr);gap:.37rem;padding:1.12rem 0}
+ .course-code .catalog-link{display:inline-block;margin:0 0 0 .9rem}
+ .course-entry h3{font-size:1.17rem}
+ .course-entry p{font-size:.98rem}
+ .course-entry .terms{font-size:.92rem;word-spacing:normal}
+ .service-list>div{grid-template-columns:minmax(0,1fr) auto;gap:.16rem .5rem;padding:.79rem 0}
+ .service-list dt{grid-area:1/1}
+ .service-list>div dd:first-of-type{grid-area:2/1/3/-1;font-size:.967rem}
+ .service-list .years{grid-area:1/2;font-size:.9rem;max-width:none}
+}
+@media print{
+ .page-links{display:none}
+ .course-entry,.service-list>div{break-inside:avoid;padding:.35rem 0}
+ .directory-section>h2{break-after:avoid}
+}
+
+/* One entry per conference, with a date for each distinct role. */
+.page-service :is(#organizing,#committees) .service-list>div{
+ grid-template-columns:9.5rem minmax(0,1fr);padding:.66rem 0;border-bottom:1px solid var(--rule)}
+.page-service :is(#organizing,#committees) .service-list dd{
+ grid-area:auto;font-variant-numeric:tabular-nums;line-height:1.5;text-wrap:wrap}
+.service-term{display:inline-block;max-width:100%;vertical-align:baseline}
+.service-term abbr{cursor:help;text-decoration:none}
+.service-dot{margin-inline:.23rem;color:var(--muted)}
+@media(min-width:1100px){
+ .page-service #committees .service-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 2.5rem}
+}
+@media(max-width:680px){
+ .page-service :is(#organizing,#committees) .service-list>div{
+   grid-template-columns:7.35rem minmax(0,1fr);gap:.1rem .55rem}
+ .page-service #organizing .service-list>div{grid-template-columns:4.15rem minmax(0,1fr)}
+ .page-service :is(#organizing,#committees) .service-list dt{font-size:.91rem}
+ .page-service :is(#organizing,#committees) .service-list dd{font-size:.94rem}
+ .service-dot{display:none}
+ .service-term{display:block}
+ .service-term+.service-dot+.service-term{margin-top:.16rem}
+}
+@media print{
+ .page-service :is(#organizing,#committees) .service-list>div{padding:.32rem 0}
+}
+
+/* Keep a committee appointment and its year together. */
+@media (min-width:681px) {
+  .page-service #committees .service-list>div {grid-template-columns:8.6rem minmax(0,1fr);column-gap:1rem}
+  .page-service #committees .service-dot {margin-inline:.09rem}
+  .page-service #journals .years {max-width:19.3rem;text-wrap:balance}
+}
+@media (min-width:1100px) and (max-width:1200px) {
+  .page-service #committees .service-list {column-gap:1.6rem}
+  .page-service #committees .service-list>div {grid-template-columns:8rem minmax(0,1fr);column-gap:.7rem}
+}
+@media (max-width:680px) {
+  .page-service #journals .service-list>div {grid-template-columns:minmax(0,1fr)}
+  .page-service #journals .service-list .years {grid-area:3/1;text-align:left;text-wrap:pretty}
+}

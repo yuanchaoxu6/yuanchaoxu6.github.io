@@ -1,0 +1,18 @@
+/* Both versions share the current homepage's recruiting color and inset. */
+.mix-e .opening{display:block;line-height:1.5;text-wrap:pretty}
+.mix-e .opening strong{display:inline;white-space:nowrap;margin:0}
+.mix-e .opening a{margin:0;text-decoration:underline;text-underline-offset:.15em;text-decoration-color:#8fadc1}
+.mix-e .opening a:hover{text-decoration-color:currentColor}
+.mix-e .opening-a{display:flex;align-items:baseline;column-gap:1.25rem}
+.opening-body{min-width:0}
+.opening-body small{display:block;color:#49545c;font-size:.94rem;line-height:1.5;margin-top:.24rem}
+.opening-options{display:grid;gap:1.1rem}
+.opening-options .variant-link{display:inline-block;margin:0 0 .45rem;font-size:.94rem;font-weight:700}
+@media(max-width:960px){
+ .mix-e .opening-a{display:block}
+ .mix-e .opening-a strong{display:block;margin-bottom:.22rem}
+}
+@media(max-width:680px){
+ .mix-e .opening{font-size:1rem;line-height:1.5}
+ .opening-body small{margin-top:.42rem}
+}

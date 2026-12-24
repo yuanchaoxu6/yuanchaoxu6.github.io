@@ -1,0 +1,19 @@
+html[data-theme="pacific"] {
+  --paper:#ffffff;
+  --navy:#06385b;
+  --ink:#20364a;
+  --muted:#536b7e;
+  --link:#005fa5;
+  --header:#003d62;
+  --nav:#ffffff;
+  --nav-note:#d3e9f7;
+  --stripe:#f6c046;
+  --gold:#e9ac24;
+  --notice:#eef6fb;
+  --edge:#e3a320;
+  --notice-title:#053e64;
+  --gpu:#135e99;
+  --gpu-paper:#eaf3fc;
+  --cxl:#007369;
+  --cxl-paper:#e9f6f3;
+}

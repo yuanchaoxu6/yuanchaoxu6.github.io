@@ -1,0 +1,107 @@
+/* Shared masthead and selected homepage palette. */
+html[data-theme]:not([data-theme="original"]) {
+  --rule:color-mix(in srgb,var(--ink) 16%,var(--paper));
+  --underline:color-mix(in srgb,var(--link) 48%,var(--paper));
+}
+html[data-theme]:not([data-theme="original"]) {
+  & body {background:var(--paper)}
+  & .top, & .top nav.open {background:var(--header);color:var(--nav)}
+  & .identity, & .top nav a {color:var(--nav)}
+  & .top nav a::after {background:var(--stripe)}
+  & .dept {color:var(--nav-note);border-left-color:color-mix(in srgb,var(--nav) 38%,var(--header))}
+  & .top :focus-visible {outline-color:var(--stripe)}
+  & main :focus-visible {outline-color:var(--link)}
+  & .intro .bio a, & .opening a, & .mix-news a {text-decoration-color:var(--underline)}
+  & main a:hover {text-decoration-color:currentColor}
+  & .mix-e .opening {background:var(--notice);border-color:var(--edge)}
+  & .opening strong {color:var(--notice-title)}
+  & .opening-body small, & .mix-news li div:first-child {color:var(--muted)}
+  & .focus-area {--topic:var(--gpu);--wash:var(--gpu-paper)}
+  & .focus-area+.focus-area {--topic:var(--cxl);--wash:var(--cxl-paper)}
+  & .mix-topics .focus-area {
+    background:var(--wash);--line:color-mix(in srgb,var(--topic) 19%,var(--wash))
+  }
+  & .focus-area h3 svg, & .works small, & .works a:hover b {color:var(--topic)}
+  & .focus-area h3 {color:color-mix(in srgb,var(--topic) 78%,#101d27)}
+  & .vision-dialog {background:var(--paper)}
+  & .vision-dialog button {background:var(--gpu-paper);color:var(--navy)}
+  & .vision-dialog button:hover {background:var(--rule)}
+  & .copyright {border-color:var(--rule)}
+}
+[data-theme="cobalt"] .top {box-shadow:inset 0 -1px 0 var(--rule)}
+[data-theme="cobalt"] .top nav a:is([aria-current],:hover) {color:var(--link)}
+[data-theme="cobalt"] .top nav.open a {border-color:var(--rule)}
+@media(max-width:900px) {
+  html[data-theme]:not([data-theme="original"]) .top nav.open a[aria-current] {color:var(--stripe)}
+}
+
+/* Interior page accents distinguish labels, people and responsibilities. */
+html[data-theme="pacific"] {
+  --copper:#8a4a24;
+  --green:#006145;
+  --teal:#006b65;
+  --plum:#774060;
+  --slate:#405a6e;
+  --section-rule:#a4bfce;
+}
+:where(html[data-theme="pacific"]) :is(.pubyear>h2,.directory-section>h2,.roster-head) {
+  position:relative;
+  border-color:var(--section-rule)
+}
+:where(html[data-theme="pacific"]) :is(.pubyear>h2,.directory-section>h2,.roster-head)::after {
+  position:absolute;
+  content:"";
+  inset:auto auto -1px 0;
+  width:2.55rem;
+  height:3px;
+  background:var(--gold)
+}
+html[data-theme="pacific"] :is(.paper .venue,.service-list dt,.course-code,.topic-label) {
+  color:var(--copper)
+}
+html[data-theme="pacific"] .paper {border-color:var(--rule)}
+html[data-theme="pacific"] .paper:target {
+  background:var(--notice);
+  box-shadow:8px 0 var(--notice),-8px 0 var(--notice),-11px 0 var(--gold)
+}
+html[data-theme="pacific"] .page-publications .authors {color:#334e63}
+html[data-theme="pacific"] .page-publications .authors strong {color:var(--slate)}
+html[data-theme="pacific"] .page-publications .student:is(:hover,:focus-visible) {color:#004633}
+html[data-theme="pacific"] .filterbar :is(input,select) {border-color:#829dad}
+html[data-theme="pacific"] .filterbar :is(input,select):hover {border-color:var(--link)}
+html[data-theme="pacific"] .filterbar :is(input,select):focus {background:var(--notice)}
+html[data-theme="pacific"] .filterbar input::placeholder {color:var(--muted)}
+html[data-theme="pacific"] .filterbar .field svg {color:var(--gpu)}
+html[data-theme="pacific"] :is(.member-papers a,.roster-head>span,.terms span) {color:var(--teal)}
+html[data-theme="pacific"] .member .distinction {border-color:var(--section-rule)}
+html[data-theme="pacific"] .member-papers a:is(:hover,:focus-visible) {color:#004f4a}
+html[data-theme="pacific"] .course-entry p:not(.catalog-name) {color:var(--slate)}
+html[data-theme="pacific"] .service-term .chair-role {color:var(--plum)}
+html[data-theme="pacific"] .service-term abbr {text-decoration:underline dotted;text-underline-offset:.2em;text-decoration-color:var(--section-rule)}
+html[data-theme="pacific"] .service-term abbr:hover {text-decoration-color:currentColor}
+
+/* Keep the venue and the link to an individual paper visually distinct. */
+html[data-theme="pacific"] .paper .venue .venue-link {
+  color:inherit;
+  text-decoration:underline;
+  text-decoration-color:color-mix(in srgb,currentColor 42%,transparent);
+  text-decoration-thickness:1px;
+  text-underline-offset:.18em
+}
+html[data-theme="pacific"] :is(.paper .venue,.mix-news) .venue-link:is(:hover,:focus-visible) {
+  color:var(--link);
+  text-decoration-color:currentColor;
+  text-decoration-thickness:1.6px
+}
+
+/* The standard publication page uses scheme B with green student names. */
+html[data-theme="pacific"] .page-publications:not([data-citation]) .paper :is(h3,h3 a) {color:#0d4a81}
+html[data-theme="pacific"] .page-publications:not([data-citation]) .paper h3 a:is(:hover,:focus-visible) {color:var(--link)}
+html[data-theme="pacific"] .page-publications:not([data-citation]) .paper :is(.authors,.authors strong) {color:#303539}
+html[data-theme="pacific"] .page-publications:not([data-citation]) .paper .venue-full {color:#5b6674}
+html[data-theme="pacific"] .page-publications:not([data-citation]) :is(.authors .student,.student-key) {
+  color:#006145;text-decoration-color:currentColor;text-decoration-thickness:1.8px
+}
+html[data-theme="pacific"] .page-publications:not([data-citation]) .authors a.student:is(:hover,:focus-visible) {
+  text-decoration-thickness:2.5px;background:color-mix(in srgb,#006145 7%,white)
+}
