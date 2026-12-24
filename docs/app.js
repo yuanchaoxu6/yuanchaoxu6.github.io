@@ -43,6 +43,9 @@ if (el('q')) {
      (!topic||p.dataset.topic.split('|').includes(topic)) && terms.every(t=>fields.includes(t));
     p.hidden=!show;if(show)matches++;
    });
+   section.querySelectorAll('.conference-year').forEach(group=>{
+     group.hidden=!group.querySelector('.paper:not([hidden])');
+   });
    section.hidden=matches===0;count+=matches;
    if(section===workshops)other=matches;
    if(byType) {

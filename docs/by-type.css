@@ -32,3 +32,39 @@
   clip-path:inset(50%);
   white-space:nowrap
 }
+
+/* Years divide the conference list without adding a fourth publication type. */
+.conference-year {padding-top:1.2rem}
+.conference-year > h3 {
+  display:flex;
+  align-items:center;
+  gap:.85rem;
+  font:700 1.25rem/1.35 var(--sans);
+  color:var(--navy);
+  font-variant-numeric:tabular-nums;
+  letter-spacing:-.015em;
+  break-after:avoid
+}
+.conference-year > h3::after {
+  content:"";
+  flex:1;
+  height:1px;
+  background:var(--section-rule)
+}
+.conference-year .paper h4 {
+  margin:0;
+  font:700 var(--paper-size)/1.4 var(--sans);
+  letter-spacing:-.012em;
+  text-wrap:pretty;
+  overflow-wrap:anywhere;
+  color:#0d4a81
+}
+.conference-year .paper h4 a {color:inherit}
+.conference-year .paper h4 a:is(:hover,:focus-visible) {color:var(--link)}
+@media(max-width:680px) {
+  .conference-year {padding-top:1rem}
+  .conference-year > h3 {font-size:1.16rem}
+}
+@media print {
+  .conference-year {padding-top:8pt}
+}

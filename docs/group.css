@@ -83,27 +83,23 @@
   .student-profile {--size:4.5rem;break-inside:avoid}
 }
 
-/* Alumni */
-.alumni-lists,.alumni-flat { display:grid; column-gap:clamp(2rem,6vw,5rem) }
-.alumni-lists { grid-template-columns:1.35fr 1fr; margin-top:1.1rem }
-.alumni-flat { grid-template-columns:repeat(2,minmax(0,1fr)); margin-top:.28rem }
-.alumni-lists h3 { margin-bottom:.45rem; font-size:1.095rem }
-#alumni ul { list-style:none; padding:0 }
-#alumni li { display:flex; align-items:baseline; flex-wrap:wrap; gap:.16rem 1rem; padding:.59rem 0; font-size:1.02rem; line-height:1.5; border-bottom:1px solid var(--rule) }
-#alumni li:last-child { border-bottom:0 }
-#alumni li>span { flex:1 0 auto }
-@media(min-width:811px) {
- #alumni .alumni-flat li:nth-last-child(2):nth-child(even) { border-bottom:0 }
+/* Alumni follow the same column guides as the student profiles. */
+.alumni-lists {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  column-gap:clamp(1.7rem,3.55vw,3.25rem);
+  margin-top:1.2rem
 }
+.alumni-lists h3 {margin-bottom:.28rem;color:var(--navy);break-after:avoid}
+#alumni ul {list-style:none;padding:0}
+#alumni li {padding:.55rem 0;font-size:1.02rem;line-height:1.5;border-bottom:1px solid var(--rule)}
+#alumni li:last-child {border-bottom:0}
 @media(max-width:980px) {
- .alumni-lists,.alumni-flat { column-gap:1.55rem }
- .member { gap:.15rem .62rem }
+ .member {gap:.15rem .62rem}
 }
 @media(max-width:810px) {
- .roster-head span { display:none }
- .alumni-lists,.alumni-flat { display:block }
- .alumni-lists section+section { margin-top:1.15rem }
- .roster + .roster { margin-top:1.65rem }
+ .roster-head span {display:none}
+ .alumni-lists {grid-template-columns:minmax(0,1fr);row-gap:1.15rem}
 }
 @media print {
  .roster article,#alumni li { break-inside:avoid }
