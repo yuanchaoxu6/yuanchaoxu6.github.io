@@ -51,17 +51,15 @@
  .research-directions p,.research-answer{font-size:1rem}
 }
 
-/* Labels complement the illustration. Keep them as text at every screen size. */
+/* The research diagram and its enlarged view share these four goals. */
 .vision-key {
   display:grid;
   grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:.78rem;
   list-style:none;
-  width:94%;
-  margin:1rem auto 0;
-  padding:.72rem 0;
-  border:1px solid #bed1e0;
-  border-radius:.55rem;
-  background:#f9fbfe;
+  width:100%;
+  margin:1.16rem auto 0;
+  padding:0;
   color:var(--ink,#20364a);
   line-height:1.25;
   font-size:clamp(1rem,1.3vw,1.09rem);
@@ -69,55 +67,48 @@
   break-inside:avoid;
 }
 .vision-key li{
-  position:relative;
   display:flex;
   align-items:center;
   justify-content:center;
-  gap:clamp(.43rem,1vw,.9rem);
-  padding:0 .35rem;
+  gap:.58rem;
+  padding:.66rem .35rem;
   text-align:center;
+  border:1px solid #c5dced;
+  border-radius:.45rem;
+  background:#f0f7fd;
 }
-.vision-key li+li::before{
-  position:absolute;
-  content:"";
-  inset-inline-start:0;
-  top:50%;
-  transform:translate(-50%,-50%);
-  height:.29rem;
-  width:.29rem;
-  border-radius:50%;
-  background:#8daac2;
-}
+.vision-key li:nth-child(2){border-color:#b4dbd4;background:#eaf7f4}
+.vision-key li:nth-child(3){border-color:#dcd1ea;background:#f5f1fa}
+.vision-key li:nth-child(4){border-color:#ecd6bf;background:#fdf5ec}
 .vision-key svg{
   display:block;
   flex:none;
-  width:clamp(1.78rem,2.55vw,2.08rem);
+  width:1.82rem;
   height:auto;
   color:var(--gpu,#135e99);
 }
 .vision-key li:nth-child(2) svg{color:var(--cxl,#007369)}
 .vision-key li:nth-child(3) svg{color:#705297}
 .vision-key li:nth-child(4) svg{color:#b65c22}
-.vision-dialog .vision-key{margin-top:1.25rem}
 @media(max-width:1020px){
- .vision-key{width:100%;font-size:.97rem}
+ .vision-key{font-size:.97rem}
+}
+@media(max-width:850px){
+ .vision-key{gap:.5rem}
 }
 @media(max-width:760px){
- .vision-key{font-size:.92rem;padding:.6rem 0;margin-top:.68rem}
- .vision-key li{flex-direction:column;gap:.3rem;padding-inline:.1rem}
- .vision-key li+li::before{height:75%;width:1px;background:#d5e0e9;border-radius:0}
- .vision-key svg{width:1.62rem}
- .vision-key.key-decisions span{max-width:9ch}
+ .vision-key{font-size:.92rem;margin-top:.85rem}
+ .vision-key li{flex-direction:column;gap:.3rem}
+ .vision-key svg{width:1.58rem}
 }
 @media(max-width:500px){
  .vision-key{font-size:.88rem}
 }
-@media(max-width:356px){
- .vision-key{grid-template-columns:1fr 1fr;row-gap:.75rem}
- .vision-key li:nth-child(3)::before{display:none}
- .vision-key.key-decisions span{max-width:none}
+@media(max-width:490px){
+ .vision-key{grid-template-columns:1fr 1fr;row-gap:.6rem}
+ .vision-key li{flex-direction:row;gap:.42rem;font-size:.93rem;padding:.57rem .22rem}
+ .vision-key svg{width:1.46rem}
 }
 @media print{
- .vision-key{font-size:10pt;margin-top:.5rem;padding:.4rem 0;width:100%}
- .vision-key svg{width:1.5rem}
+ .vision-key{font-size:10pt}
 }
