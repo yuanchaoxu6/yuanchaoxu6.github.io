@@ -92,7 +92,14 @@
 }
 .alumni-lists h3 {margin-bottom:.28rem;color:var(--navy);break-after:avoid}
 #alumni ul {list-style:none;padding:0}
-#alumni li {padding:.55rem 0;font-size:1.02rem;line-height:1.5;border-bottom:1px solid var(--rule)}
+#alumni li {
+  display:flex;align-items:baseline;justify-content:space-between;gap:.4rem 1rem;
+  padding:.55rem 0;font-size:1.02rem;line-height:1.5;border-bottom:1px solid var(--rule)
+}
+#alumni .years {
+  flex:none;color:var(--muted);font-size:.925rem;font-weight:400;
+  font-variant-numeric:tabular-nums;white-space:nowrap
+}
 #alumni li:last-child {border-bottom:0}
 @media(max-width:980px) {
  .member {gap:.15rem .62rem}
