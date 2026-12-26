@@ -56,7 +56,7 @@ html[data-theme="pacific"] {
   height:3px;
   background:var(--gold)
 }
-html[data-theme="pacific"] :is(.paper .venue,.service-list dt,.course-code,.topic-label) {
+html[data-theme="pacific"] :is(.service-list dt,.course-code,.topic-label) {
   color:var(--copper)
 }
 html[data-theme="pacific"] .paper {border-color:var(--rule)}
@@ -66,7 +66,6 @@ html[data-theme="pacific"] .paper:target {
 }
 html[data-theme="pacific"] .page-publications .authors {color:#334e63}
 html[data-theme="pacific"] .page-publications .authors strong {color:var(--slate)}
-html[data-theme="pacific"] .page-publications .student:is(:hover,:focus-visible) {color:#004633}
 html[data-theme="pacific"] .filterbar :is(input,select) {border-color:#829dad}
 html[data-theme="pacific"] .filterbar :is(input,select):hover {border-color:var(--link)}
 html[data-theme="pacific"] .filterbar :is(input,select):focus {background:var(--notice)}
@@ -80,28 +79,29 @@ html[data-theme="pacific"] .service-term .chair-role {color:var(--plum)}
 html[data-theme="pacific"] .service-term abbr {text-decoration:underline dotted;text-underline-offset:.2em;text-decoration-color:var(--section-rule)}
 html[data-theme="pacific"] .service-term abbr:hover {text-decoration-color:currentColor}
 
-/* Keep the venue and the link to an individual paper visually distinct. */
-html[data-theme="pacific"] .paper .venue .venue-link {
+/* Venue names remain links, with the source for each paper in blue. */
+html[data-theme="pacific"] .page-publications .paper .venue {color:#000}
+html[data-theme="pacific"] .page-publications .venue .venue-link {
   color:inherit;
-  text-decoration:underline;
-  text-decoration-color:color-mix(in srgb,currentColor 42%,transparent);
-  text-decoration-thickness:1px;
-  text-underline-offset:.18em
+  text-decoration:none
 }
-html[data-theme="pacific"] :is(.paper .venue,.mix-news) .venue-link:is(:hover,:focus-visible) {
+html[data-theme="pacific"] .page-publications .venue .venue-link:is(:hover,:focus-visible) {
+  color:var(--link)
+}
+html[data-theme="pacific"] .mix-news .venue-link:is(:hover,:focus-visible) {
   color:var(--link);
   text-decoration-color:currentColor;
   text-decoration-thickness:1.6px
 }
 
-/* The standard publication page uses scheme B with green student names. */
+/* Publication titles, authors and full venue names. */
 html[data-theme="pacific"] .page-publications:not([data-citation]) .paper :is(h3,h3 a) {color:#0d4a81}
 html[data-theme="pacific"] .page-publications:not([data-citation]) .paper h3 a:is(:hover,:focus-visible) {color:var(--link)}
 html[data-theme="pacific"] .page-publications:not([data-citation]) .paper :is(.authors,.authors strong) {color:#303539}
 html[data-theme="pacific"] .page-publications:not([data-citation]) .paper .venue-full {color:#5b6674}
 html[data-theme="pacific"] .page-publications:not([data-citation]) :is(.authors .student,.student-key) {
-  color:#006145;text-decoration-color:currentColor;text-decoration-thickness:1.8px
+  color:#000;text-decoration-color:currentColor;text-decoration-thickness:1.8px
 }
 html[data-theme="pacific"] .page-publications:not([data-citation]) .authors a.student:is(:hover,:focus-visible) {
-  text-decoration-thickness:2.5px;background:color-mix(in srgb,#006145 7%,white)
+  text-decoration-thickness:2.5px;background:var(--notice)
 }
