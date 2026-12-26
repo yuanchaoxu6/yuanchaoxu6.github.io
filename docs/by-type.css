@@ -35,10 +35,17 @@
 
 /* Use whitespace within a year. The conference year headings have their own rules. */
 .page-publications[data-by-type] .paper {border-bottom:0}
-/* Tighten only the gap between visible papers in the same year group. */
 @media screen {
-  .page-publications[data-by-type] .paper:has(~ .paper:not([hidden])) {padding-bottom:.875rem}
-  .page-publications[data-by-type] .paper:not([hidden]) ~ .paper {padding-top:.875rem}
+  /* Keep the opening space above the first visible year after filtering. */
+  .conference-year:not([hidden]) ~ .conference-year {padding-top:.25rem}
+
+  /* Leave a little more room around journal and workshop year dividers. */
+  .publication-year:has(~ .publication-year > .paper:not([hidden])) > .paper {padding-bottom:.8125rem}
+  .publication-year:has(> .paper:not([hidden])) ~ .publication-year > .paper {padding-top:.8125rem}
+
+  /* Within a visible year, each adjacent paper contributes half the gap. */
+  .page-publications[data-by-type] .paper:has(~ .paper:not([hidden])) {padding-bottom:.6875rem}
+  .page-publications[data-by-type] .paper:not([hidden]) ~ .paper {padding-top:.6875rem}
 }
 .page-publications[data-by-type] .paper .venue-link {
   font-size:1.05rem;
