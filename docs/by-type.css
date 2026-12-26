@@ -56,6 +56,11 @@
   .page-publications[data-by-type] .paper .venue-link {font-size:1rem}
 }
 
+/* Keep each source or status together at the end of the citation. */
+.page-publications[data-by-type] .venue-full {text-wrap:pretty;overflow-wrap:anywhere}
+.venue-full :is(.publication-source,.publication-status) {white-space:nowrap;margin-inline-start:.25em}
+.venue-full .publication-source {font-weight:700}
+
 /* Separate only years with visible results in the journal and workshop lists. */
 .publication-year:has(> .paper:not([hidden])) ~ .publication-year:has(> .paper:not([hidden])) {
   border-top:1px solid var(--rule)
