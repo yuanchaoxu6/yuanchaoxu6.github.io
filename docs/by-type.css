@@ -35,6 +35,11 @@
 
 /* Use whitespace within a year. The conference year headings have their own rules. */
 .page-publications[data-by-type] .paper {border-bottom:0}
+/* Tighten only the gap between visible papers in the same year group. */
+@media screen {
+  .page-publications[data-by-type] .paper:has(~ .paper:not([hidden])) {padding-bottom:.875rem}
+  .page-publications[data-by-type] .paper:not([hidden]) ~ .paper {padding-top:.875rem}
+}
 .page-publications[data-by-type] .paper .venue-link {
   font-size:1.05rem;
   letter-spacing:-.01em;
