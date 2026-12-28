@@ -1,22 +1,21 @@
-/* Current students */
+/* Group page: one profile per row, with a shared measure for both sections. */
+.page-group main > .container,.page-group footer.container {max-width:51rem}
+.page-group .pagehead {padding-block:2.2rem 1.65rem}
 .roster + .roster {margin-top:1.9rem}
 .roster h2 {font-size:1.65rem;line-height:1.28;letter-spacing:-.028em}
 .roster h3 {font:700 1.12rem/1.42 var(--sans);letter-spacing:-.01em}
 .roster-head {padding-bottom:.83rem;border-bottom:1px solid #a9bbcb}
-.student-grid {
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  column-gap:clamp(1.7rem,3.55vw,3.25rem)
-}
+.student-grid {display:grid;grid-template-columns:minmax(0,1fr)}
 .student-profile {
-  --size:clamp(5.6rem,8vw,6.75rem);
+  --size:5.5rem;
   display:grid;
   grid-template-columns:var(--size) minmax(0,1fr);
   align-items:center;
-  gap:clamp(.9rem,1.45vw,1.3rem);
-  padding:1.3rem 0;
+  gap:1.45rem;
+  padding:1rem 0;
   border-bottom:1px solid var(--rule)
 }
+.student-profile:last-child {border-bottom:0;padding-bottom:.35rem}
 .student-photo {display:block;border-radius:50%;overflow:hidden;background:#fff}
 .student-photo img {
   display:block;
@@ -27,8 +26,8 @@
 /* Tighten the two wider original compositions without changing the image files. */
 .student-photo img[src$="/yuxin.webp"] {transform:scale(1.97);transform-origin:left 41%}
 .student-photo img[src$="/gangqi.jpg"] {transform:scale(1.4);transform-origin:50% 34%}
-@media(min-width:1101px) {
-  .student-details .distinction {border-left:1px solid var(--rule);padding-left:.76rem}
+@media(min-width:811px) {
+  .student-details .distinction {border-left:1px solid var(--rule);padding-left:.8rem}
 }
 .student-photo:hover + .student-info h3 a {text-decoration:underline;text-underline-offset:.17em}
 .member,.student-details {
@@ -37,24 +36,24 @@
   flex-wrap:wrap;
   gap:.12rem .82rem
 }
+.member {justify-content:space-between}
 .member a {color:var(--link)}
+.member small {font-variant-numeric:tabular-nums}
 .member small,.student-details,.student-details small {font-size:.95rem;line-height:1.45;color:var(--muted)}
-.student-details {margin-top:.2rem;gap:.08rem .8rem}
-.student-details .mentorship {flex-basis:100%;text-wrap:balance}
+.student-details {margin-top:.22rem;gap:.12rem .8rem}
+.student-details .mentorship {flex-basis:100%;text-wrap:pretty}
+.mentorship .since {white-space:nowrap}
 .interest {
-  font-size:1rem;line-height:1.45;
-  margin-top:.33rem;max-width:none;
-  display:flex;align-items:baseline;gap:.5rem;text-wrap:pretty
+  font-size:1rem;line-height:1.48;color:var(--ink);
+  margin-top:.25rem;max-width:none;
+  display:flex;align-items:baseline;gap:.32em;text-wrap:pretty
 }
-.topic-label {color:#89502d;font-weight:700;font-size:.92rem}
-.undecided {color:var(--muted)}
-@media(min-width:981px) {
-  .student-profile:nth-last-child(-n+2) {border-bottom:0;padding-bottom:.35rem}
+.page-group .interest .topic-label {flex:none;color:inherit;font-weight:700}
+@media(max-width:1023px) {
+  .student-profile {--size:5.3rem;gap:1.18rem}
 }
 @media(max-width:980px) {
-  .student-grid {grid-template-columns:minmax(0,1fr)}
-  .student-profile {--size:6rem;gap:1.2rem;padding:1rem 0}
-  .student-profile:last-child {border-bottom:0;padding-bottom:.3rem}
+  .member {gap:.15rem .62rem}
 }
 @media(max-width:810px) {
   .roster h2 {font-size:1.42rem}
@@ -62,28 +61,32 @@
   .roster + .roster {margin-top:1.65rem}
   .member small,.student-details,.student-details small {font-size:.916rem}
 }
+@media(max-width:680px) {
+  .page-group .container {width:calc(100% - 2.25rem)}
+  .page-group .navwrap {min-height:3.6rem}
+  .page-group .pagehead {padding-block:1.55rem 1.45rem}
+  .page-group h1 {font-size:2.2rem}
+  .page-group .page-links {gap:.5rem 1rem}
+  .page-group .page-links a {font-size:.88rem}
+  .student-profile {--size:clamp(3.8rem,18vw,4.7rem);align-items:start;gap:.92rem}
+  .member small,.student-details,.student-details small {font-size:.9rem}
+  .interest {display:block;font-size:.965rem}
+}
 @media(max-width:585px) {
-  .student-profile {--size:clamp(4.45rem,19.8vw,5.4rem);align-items:start;gap:.94rem}
   .student-photo {margin-top:.2rem}
   .member,.student-details {display:block}
   .member small,.student-details small {display:block}
-  .student-details {margin-top:.1rem}
-  .interest {margin-top:.26rem;font-size:.975rem}
 }
-@media(max-width:480px) {
-  .page-group .page-links {gap:.35rem .72rem}
-  .page-group .page-links a {font-size:.9rem}
-}
-@media(max-width:370px) {
-  .student-profile {--size:3.9rem;gap:.78rem}
-  .interest {display:block}
-  .topic-label {margin-right:.12rem}
+@media(max-width:380px) {
+  .student-profile {gap:.72rem}
+  .page-group .page-links {gap:.45rem .65rem}
+  .page-group .page-links a {font-size:.83rem}
 }
 @media print {
   .student-profile {--size:4.5rem;break-inside:avoid}
 }
 
-/* Alumni follow the same column guides as the student profiles. */
+/* Alumni remain grouped by degree. */
 .alumni-lists {
   display:grid;
   grid-template-columns:repeat(2,minmax(0,1fr));
@@ -101,9 +104,6 @@
   font-variant-numeric:tabular-nums;white-space:nowrap
 }
 #alumni li:last-child {border-bottom:0}
-@media(max-width:980px) {
- .member {gap:.15rem .62rem}
-}
 @media(max-width:810px) {
  .roster-head span {display:none}
  .alumni-lists {grid-template-columns:minmax(0,1fr);row-gap:1.15rem}
